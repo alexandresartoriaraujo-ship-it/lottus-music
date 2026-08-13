@@ -25,9 +25,33 @@ public class Musicas {
             IO.println("A duração não pode ser negativa");
         }
     }
+    public  void setTitulo(String titulo){
+        this . titulo = titulo;
 
-    public String getTitulo(){
-        if (titulo )
+    }
+    public void setArtista(String artista){
+        this . artista = artista;
+    }
+    public void setAnoDeLancamento(String anoDeLancamento){
+        this. anoDeLancamento = anoDeLancamento;
+    }
+    public void setLetras(String letras){
+        this. letras = letras;
     }
 
-}
+    public void setGenero(String genero){
+        this. genero = genero;
+    }
+    public void setDescricao(String descricao){
+        this. descricao = descricao;
+    }
+    public void setOuvintes(int ouvintes){
+        this. ouvintes = ouvintes;
+    }
+    public void setAlbum(String album){
+        this. album = album;
+    }
+    public void setImgCapa(String imgCapa){
+        this. imgCapa = imgCapa;
+
+    }
